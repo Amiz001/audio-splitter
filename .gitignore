@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.local
+
+# Clips and reports are created by split.js. They are not part of the repo.
+output/*
+!output/.gitkeep
+
+# Local recordings stay on this machine.
+input/*.mp3
+input/*.wav
+input/*.m4a
+!input/sample.mp3
